@@ -13,7 +13,9 @@ Returns standardized region data including short names, display names, and paire
 <!-- BEGIN_TF_DOCS -->
 ## Requirements
 
-No requirements.
+The following requirements are needed by this module:
+
+- <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (~> 1.0)
 
 ## Providers
 
