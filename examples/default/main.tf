@@ -1,6 +1,6 @@
 module "regions" {
   source  = "cloudnationhq/locations/azure"
-  version = "~> 1.0"
+  version = "~> 3.0"
 
   location = {
     primary   = "westeurope"
