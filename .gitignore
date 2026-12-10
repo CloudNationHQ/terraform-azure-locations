@@ -30,3 +30,29 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Terraform working dirs and state
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Lock files
+.terraform.lock.hcl
+
+# Local variable, override and plan files
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*tfplan*
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+# Vendored Go test dependencies
+tests/vendor/
