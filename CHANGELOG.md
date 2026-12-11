@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.0.0](https://github.com/CloudNationHQ/terraform-azure-locations/compare/v2.0.0...v3.0.0) (2026-12-10)
+
+
+### ⚠ BREAKING CHANGES
+
+* Terraform versions below 1.0 and 2.0 or later are no longer supported.
+
+### Bug Fixes
+
+* require Terraform 1.x ([#15](https://github.com/CloudNationHQ/terraform-azure-locations/issues/15)) ([db1263e](https://github.com/CloudNationHQ/terraform-azure-locations/commit/db1263e6359fb75e12a5f4deddcde37f9a8299ae))
+
 ## [2.0.0](https://github.com/CloudNationHQ/terraform-azure-locations/compare/v1.0.1...v2.0.0) (2025-11-12)
 
 
